@@ -1,0 +1,6 @@
+@DeprecatedApiDemo_HostAddress = http://localhost:5220
+
+GET {{DeprecatedApiDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
